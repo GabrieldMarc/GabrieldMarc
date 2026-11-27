@@ -2,7 +2,6 @@
 
 - 💼 Atualmente trabalho com Vendas.
 - 💻 Eng. Software Unicesumar.
-- 😁 ele/dele.
 - 🎮 Apaixonado em jogos.
 
 <div>
